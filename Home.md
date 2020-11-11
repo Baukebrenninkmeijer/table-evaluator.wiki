@@ -2,8 +2,8 @@
 
 ## Interesting literature about synthetic data:
 
-### Synthetic data
+### Relational data
 
-### Synthetic Graph data
+### Graph data
 
-### Synthetic sequential data
+### Sequential data
