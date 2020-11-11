@@ -1,4 +1,8 @@
-# Welcome to the table-evaluator wiki!
+# Table GANs in the Netherlands
+
+## Who are we
+
+A number of organizations based in NL discovered through MSc student activities that they share an interest in the generation of synthetic tabular data. Representatives from ABN AMRO, De Volksbank, Radboud University and VGZ meet online on an irregular basis to share information and learn from each other's experiences.
 
 ## Interesting literature about synthetic data:
 
